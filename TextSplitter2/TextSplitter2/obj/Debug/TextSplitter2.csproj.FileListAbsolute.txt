@@ -1,0 +1,10 @@
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\bin\Debug\TextSplitter2.exe.config
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\bin\Debug\TextSplitter2.exe
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\bin\Debug\TextSplitter2.pdb
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.Form1.resources
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.Properties.Resources.resources
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.exe
+C:\Users\Student\source\repos\TextSplitter2\TextSplitter2\obj\Debug\TextSplitter2.pdb
